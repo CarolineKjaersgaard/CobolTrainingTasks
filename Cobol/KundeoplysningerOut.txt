@@ -1,0 +1,35 @@
+DK00000001
+Mikkel Jorgensen
+12345678901234567890 0012345.6 DKK
+Norregade  12A   2     th
+Aarhus     8000
+22334455 mikkel.joergensen@email.dk
+
+DK00000002
+Sofie Larsen
+98765432109876543210 0004567.8 DKK
+Ostergade  5B    1     tv
+Kobenhavn  2100
+33445566 sofie.larsen@email.dk
+
+DK00000003
+Anders Nielsen
+11223344556677889900 0078900.0 DKK
+Vestergade 8     st    mf
+Odense     5000
+44556677 anders.nielsen@email.dk
+
+DK00000004
+Emma Christensen
+99887766554433221100 0001234.4 DKK
+Strandvej  3C    3     tv
+Hellerup   2900
+55667788 emma.christensen@email.dk
+
+DK00000005
+Jonas Pedersen
+66554433221100998877 0099999.9 DKK
+Brogade    10    st    th
+Randers    8900
+66778899 jonas.pedersen@email.dk
+

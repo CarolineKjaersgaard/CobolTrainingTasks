@@ -1,0 +1,5 @@
+       02 CUSTOMER-ID PIC X(10). 
+       02 ACOUNT-ID PIC X(10). 
+       02 ACOUNT-TYPE PIC X(20). 
+       02 BALANCE PIC ZZZZZZ9V99. 
+       02 VALUTA-KD PIC X(3). 
